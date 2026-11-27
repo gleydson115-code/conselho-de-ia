@@ -1,4 +1,4 @@
-# Exemplo público, mesclar apenas na próxima aula de configuração.
+# Exemplo público. Mescle somente se o ai-memory ainda não estiver conectado.
 # Requer ai-memory instalado e configurado localmente para seu servidor autorizado.
 # O bridge lê o endereço e a autenticação locais; nenhum segredo fica neste arquivo.
 # Este modo não encaminha identidade de sessão: informe workspace e project nas consultas.
